@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pulseId": "pulse.github-repositories",
-  "fetchedAt": "2027-01-01T09:42:30.177Z",
-  "expiresAt": "2027-01-02T09:42:30.177Z",
+  "fetchedAt": "2027-01-02T09:03:47.935Z",
+  "expiresAt": "2027-01-03T09:03:47.935Z",
   "query": "stars:>10000 language:javascript",
   "sortBasis": {
     "field": "stars",
@@ -15,7 +15,7 @@
       "url": "https://github.com/affaan-m/ECC",
       "source": "github",
       "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "score": 332846
+      "score": 333321
     },
     {
       "id": "github:react/react",
@@ -23,7 +23,7 @@
       "url": "https://github.com/react/react",
       "source": "github",
       "summary": "The library for web and native user interfaces.",
-      "score": 251809
+      "score": 251835
     },
     {
       "id": "github:DietrichGebert/ponytail",
@@ -31,7 +31,7 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "source": "github",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "score": 223420
+      "score": 224092
     },
     {
       "id": "github:trekhleb/javascript-algorithms",
@@ -39,7 +39,7 @@
       "url": "https://github.com/trekhleb/javascript-algorithms",
       "source": "github",
       "summary": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
-      "score": 196783
+      "score": 196782
     },
     {
       "id": "github:CyC2018/CS-Notes",
@@ -47,7 +47,7 @@
       "url": "https://github.com/CyC2018/CS-Notes",
       "source": "github",
       "summary": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
-      "score": 186754
+      "score": 186760
     }
   ]
 }
